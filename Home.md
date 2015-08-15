@@ -1,4 +1,4 @@
-Welcome to **mod_spotify** for [Corona SDK](http://coronalabs.com).
+### Welcome to **mod_spotify** for [Corona SDK](http://coronalabs.com).
 
 ___A package for authentication and access to the Spotify Web API for use with Corona SDK.___
 
