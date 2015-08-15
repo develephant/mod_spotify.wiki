@@ -1,5 +1,3 @@
-The package containes two modules, one for the OAuth workflow, and the other is a __"request"__ module to call the __Spotify__ API. These modules reside in the __spotify__ folder and should be left in that directory.
-
 ## Setting up a Spotify app for mod_spotify
 
 You will need to set up an app at the [__Spotify developer portal__](https://developer.spotify.com) before you can start using the API in the mod. Most importantly, we need a __client_id__.
